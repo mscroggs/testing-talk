@@ -2,6 +2,7 @@
 author:
   - "[Stephen Thompson](https://profiles.ucl.ac.uk/23126-stephen-thompson)"
   - "[Matthew Scroggs](https://profiles.ucl.ac.uk/45729-matthew-scroggs)"
+  - Based on material by Patrick Roddy
 date: 2026-12-03
 format: revealjs
 institute:

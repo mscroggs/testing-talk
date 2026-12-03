@@ -1,1 +1,0 @@
-![xkcd:2347](/renovate-automating-dependency-management/figures/dependency.png)
